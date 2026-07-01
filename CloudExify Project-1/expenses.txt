@@ -1,0 +1,5 @@
+1,breakfast,2000.0,Food
+2,Lunch,3000.0,Food
+3,Dinner,4000.0,Food
+4,Trip,10000.0,Transport
+5,Buy shoes,10000.0,Shopping
